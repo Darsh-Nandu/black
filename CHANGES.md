@@ -62,6 +62,8 @@
   as `-> Annotated[Item, Body({}, example={"a": """` ... `"""})]` (#6075)
 - Fix crash on a comment inside redundant parentheses that are followed by a type
   comment, such as `x = (f(a)  # comment` followed by `)  # type: int` (#6076)
+- Fix crash on a long comment before a string return annotation, such as
+  `def f(  # comment` followed by `) -> "SomeClass":` (#6074)
 
 ### Preview style
 
